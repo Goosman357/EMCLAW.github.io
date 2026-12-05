@@ -20,18 +20,34 @@
  * an HTML copy (file) and the Open link downloads the original (download).
  * PDF cards open the PDF itself.
  *
+ * TO ADD THE PORTFOLIO VIDEO
+ * 1. Save the recording in papers/ as papers/portfolio-introduction.mp4.
+ *    Keep it under 100 MB. A leading slash breaks the GitHub project site.
+ * 2. Paste this as the first item inside items:
+ *    {
+ *      id: "portfolio-introduction",
+ *      title: "Introduction",
+ *      file: "papers/portfolio-introduction.mp4",
+ *      kind: "video",
+ *      category: "Portfolio",
+ *      date: "2026-12-04",
+ *      status: "Internal",
+ *      notes: "A short introduction to the writing samples."
+ *    },
+ *
  * KINDS: pdf | video | image | doc | link
  * STATUS: Draft | Filed | Exhibit | Internal
  * DATE: YYYY-MM-DD
  * Do not delete the DOCKET export. The page reads that name.
  */
 export const DOCKET = {
-  matter: "Your documents",
+  matter: "Eric Cassidy — Paralegal",
   court: "Drive download",
   caseNumber: "31",
   role: "Paralegal workfile",
   updated: "2026-12-04",
-  intro: "Click a card to read it. The names are the ones from your Drive download.",
+  intro:
+    "Select a card to open a writing sample. Browse by matter, or search by title. The document opens on this page.",
   showAttachGuide: true,
   items: [
     {
