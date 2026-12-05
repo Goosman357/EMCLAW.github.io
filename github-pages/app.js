@@ -273,7 +273,7 @@ function render() {
       guide,
       layout,
       el("p", { class: "foot" }, [
-        "Click a card to read the file. Word and Excel open as a readable copy; Open downloads the original.",
+        "Select a card to open the sample. Word and Excel open as a readable copy. Open downloads the original.",
       ]),
     ]),
   );
