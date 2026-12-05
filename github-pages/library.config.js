@@ -43,13 +43,23 @@
 export const DOCKET = {
   matter: "Eric Cassidy — Paralegal",
   court: "Drive download",
-  caseNumber: "31",
+  caseNumber: "32",
   role: "Paralegal workfile",
   updated: "2026-12-04",
   intro:
     "Select a card to open a writing sample. Browse by matter, or search by title. The document opens on this page.",
   showAttachGuide: true,
   items: [
+    {
+      id: "portfolio-introduction",
+      title: "Introduction",
+      file: "papers/portfolio-introduction.mp4",
+      kind: "video",
+      category: "Portfolio",
+      date: "2026-12-04",
+      status: "Internal",
+      notes: "A short introduction to the Rodriguez writing samples and how to read the cards.",
+    },
     {
       id: "insurance-letter",
       title: "Insurance Letter",
